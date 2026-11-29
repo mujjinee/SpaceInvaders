@@ -1,0 +1,11 @@
+.vs/
+out/
+build/
+build-*/
+.agents/
+.codex/
+highscores.txt
+/References/
+*.pdf
+*.zip
+/KakaoTalk_*.png
