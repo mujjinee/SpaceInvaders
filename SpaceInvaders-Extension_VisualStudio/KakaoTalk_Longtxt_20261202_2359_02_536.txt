@@ -1,0 +1,108 @@
+Term Project: Submission and Presentation Guidelines
+텀 프로젝트: 기능 확장, 제출 및 발표 안내
+English Version
+Please read the provided slides for the detailed requirements of the final stage of your term project. Below is a summary of the important information, including additional details about presentation arrangements, booking procedures, and language options. I hope this offers clarity for some students. 
+
+1. Term Project Extension (7 points)
+Download SpaceInvaders-Extension.zip and implement any two of the six requested features (R1–R6). Please pay attention to the dependencies between features.
+
+Write the initial implementation yourself. You may use AI tools for debugging, but not for generating the initial implementation.
+
+You must be able to explain the code you submit. Code that you cannot explain will receive no points.
+
+Implementing a third feature will not earn additional points.
+
+Clarification: What does "your own feature" mean?
+
+You are only required to choose and implement two of the six requested features (R1–R6).
+
+You have considerable freedom in how you design and implement them. You are encouraged to be creative, make your own design decisions, and apply the C++ concepts you have learned throughout the semester.
+
+You are not required to design or implement an entirely new feature that is not on the list, nor do you need to implement an additional feature beyond the two you have selected.
+
+2. Submission and Presentation
+Regular presentation deadline: Friday, December 11
+
+Before your presentation, please submit:
+
+Your project code folder (excluding the build folder).
+
+Your presentation slides (4–8 slides, written in English and submitted as a PDF).
+
+Your presentation should take approximately 5–10 minutes, including your slides, a live demonstration of your game, and Q&A. You should present the same code and slides that you submitted.
+
+Your official submission date is the date you present, not the date you upload your files.
+
+Late presentations are accepted until Monday, December 21, with a 15% penalty.
+
+If you present after December 11, the 15% late penalty will apply even if you uploaded your files before the deadline.
+
+No presentation, no points.
+
+3. Upcoming Classes and Presentation Arrangements
+During the next three class sessions before the final examination, each class will be structured as follows:
+
+First 20–30 minutes: Review of important course topics in preparation for the final examination.
+
+Approximately 40 minutes afterward: You may continue working on your term project, ask questions, or present your completed project for final evaluation.
+
+You have three presentation options:
+
+Presentation option   Language
+In-class presentation with the professor   English
+In-class presentation with the TA   Korean
+Individual presentation at the professor's office (K235) outside class hours   English or Korean
+ 
+
+Regardless of your chosen presentation language, your presentation slides must be written in English.
+
+How to book an in-class presentation:
+
+Please use the following booking sheet to reserve an in-class presentation slot with either the professor (in English) or the TA (in Korean).
+
+ 
+
+In-Class Presentation Booking Sheet
+
+ 
+
+If you are unable to book an in-class presentation slot, you will need to arrange an individual presentation with me during my office hours.
+
+How to book an individual presentation with me:
+
+Log in to SAINT.
+
+Submit a consultation request for your preferred date and time during my office hours.
+
+Come to my office (K235) at the confirmed date and time.
+
+Office hours for term project presentations: Monday–Friday, 6:00–8:30 p.m.
+
+I may make additional office hours available depending on demand. If additional time slots become available, I will make a separate announcement.
+
+4. Presentation Language and Evaluation
+The purpose of this presentation is to evaluate your programming knowledge and understanding, not your English proficiency.
+
+What matters most is that you can:
+
+Explain what you have built.
+
+Demonstrate that your implemented features work.
+
+Explain how you implemented your features.
+
+Explain which C++ concepts you used and why.
+
+Answer questions about your own code.
+
+You do not need to speak perfect English. Your English proficiency will not be a grading criterion.
+
+Although I am currently learning Korean, my ability to speak and understand Korean is still quite limited. I understand that this may create additional challenges for some of you, and I sincerely apologize for that.
+
+For this reason, we are offering in-class presentation slots with the TA, where you can present your project entirely in Korean. I hope this arrangement will help reduce the language barrier and ease the burden for students who are more comfortable presenting in Korean.
+
+Alternatively, if you prefer to present directly to me in Korean, you are welcome to book an individual presentation at my office outside class hours. If needed, we can use real-time translation tools to communicate with each other.
+
+Regardless of the language you use, what matters most is that you understand what you have implemented and are able to explain it.
+
+I encourage you to make good use of the remaining class time to work on your project, ask questions, and deepen your understanding of the C++ concepts we have covered throughout the semester.
