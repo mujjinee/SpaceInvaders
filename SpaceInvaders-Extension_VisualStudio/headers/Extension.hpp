@@ -43,9 +43,11 @@ public:
     Rect bounds() const override;
     void hit() override;
     int points() const override { return 200; }
-    int hp() const { return hp_; }
-    int maxHp() const { return MAX_HP; }
-    bool angry() const { return hp_ <= MAX_HP / 2; }
+    int shotCount() const override { return angry() ? 3 : 1; }
+    float fireInterval() const override { return angry() ? 0.55f : Enemy::fireInterval(); }
+    int hp() const override { return hp_; }
+    int maxHp() const override { return MAX_HP; }
+    bool angry() const override { return hp_ <= MAX_HP / 2; }
 
 private:
     static constexpr int MAX_HP = 12;

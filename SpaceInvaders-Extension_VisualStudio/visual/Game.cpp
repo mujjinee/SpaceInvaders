@@ -167,18 +167,14 @@ void Game::enemiesShoot(float dt) {
     Fleet& fleet = session_.fleet();
     enemyFireTimer_ -= dt;
     if (enemyFireTimer_ > 0.0f || fleet.count() == 0) return;
-    enemyFireTimer_ = ENEMY_FIRE_INTERVAL;
-
     // pick a random enemy; it shoots from the middle of its bottom edge
     const Enemy& shooter = *fleet.enemies()[std::rand() % fleet.count()];
     const Rect area = shooter.bounds();
     const float shotX = area.x + (area.w - SHOT_W) / 2.0f;
     const float shotY = area.y + area.h;
 
-    // R4: at half HP the boss fires three separate columns more often.
-    const BossEnemy* boss = dynamic_cast<const BossEnemy*>(&shooter);
-    if (boss != nullptr && boss->angry()) {
-        enemyFireTimer_ = 0.55f;
+    enemyFireTimer_ = shooter.fireInterval();
+    if (shooter.shotCount() == 3) {
         session_.enemyShots().fire(shotX - 38.0f, shotY, false);
         session_.enemyShots().fire(shotX + 38.0f, shotY, false);
     }

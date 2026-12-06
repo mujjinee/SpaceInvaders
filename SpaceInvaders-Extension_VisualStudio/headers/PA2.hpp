@@ -57,6 +57,12 @@ public:
     virtual char type() const;            // PA2.cpp  TODO 2  ('N', 'R' or 'A')
     virtual void hit();                   // PA2.cpp  TODO 2
 
+    virtual int shotCount() const { return 1; }
+    virtual float fireInterval() const { return 1.0f; }
+    virtual int hp() const { return 0; }
+    virtual int maxHp() const { return 0; }
+    virtual bool angry() const { return false; }
+
     float x() const { return x_; }        // provided
     float y() const { return y_; }        // provided
     bool alive() const { return alive_; } // provided

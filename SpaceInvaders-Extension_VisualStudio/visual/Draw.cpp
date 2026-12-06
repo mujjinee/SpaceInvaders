@@ -8,7 +8,6 @@
 #include "Draw.hpp"
 #include "PixelFont.hpp"
 #include "DrawExtension.hpp"   // drawDiver, drawBoss
-#include "Extension.hpp"       // BossEnemy
 
 namespace {   // helpers private to this file
 
@@ -134,9 +133,9 @@ void drawFleet(sf::RenderTarget& window, const Fleet& fleet) {
         } else if (type == 'D') {
             // R2: a diver (see DrawExtension.hpp).
             drawDiver(window, area);
-        } else if (const auto* boss = dynamic_cast<const BossEnemy*>(enemy.get())) {
+        } else if (type == 'B') {
             // R4: the same health value controls the bar and the attack phase.
-            drawBoss(window, area, boss->hp(), boss->maxHp(), boss->angry());
+            drawBoss(window, area, enemy->hp(), enemy->maxHp(), enemy->angry());
         } else {
             // EXTENSION: give your new enemy type its own picture/color here.
             drawPicture(window, UNKNOWN_ALIEN, ALIEN_ROWS, 8, area, sf::Color::White);
